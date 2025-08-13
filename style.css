@@ -1,0 +1,61 @@
+/* Animation @keys */
+div{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    animation-name: section;
+    animation-duration: 4s;
+}
+
+@keyframes section{
+    from{background-color: blueviolet;}
+    to{background-color: red;}
+}
+/* Animation Duration and Delay*/
+.anim{
+    width: 100px;
+    height: 100px;
+    background-color:aquamarine;
+    animation-name: example;
+    animation-duration: 2s;
+    animation-delay: 2s;
+}
+
+@keyframes example{
+    0% {background-color: pink;}
+    25% {background-color: green;}
+    75% {background-color: rgb(134, 226, 43);}
+    100% {background-color:blue;}
+}
+/* Negative (N) value */
+.value{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    animation-name: negative;
+    animation-duration: 4s;
+    animation-delay: -2s;
+    position:relative;
+}
+@keyframes negative{
+    25%{background-color: maroon; left: 0px; top:0px;}
+    50%{background-color: magenta; left: 200px; top:0px;}
+   
+}
+
+/* Iteration-Count */
+.count{
+    width: 100px;
+    height: 100px;
+    background-color:rgb(134, 226, 43);
+    animation-name: count;
+    animation-duration: 4s;
+    position:relative;
+    animation-iteration-count: 3;
+}
+@keyframes count{
+    25%{background-color: maroon; left: 0px; top:0px;}
+    50%{background-color: magenta; left: 200px; top:0px;}
+   
+}
+
